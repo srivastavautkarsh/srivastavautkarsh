@@ -19,7 +19,5 @@
 - Alternate profile: https://github.com/utkarshsrivastava
 - Leetcode : https://leetcode.com/u/srivastavautkarsh_/
 
-Talisman : - Design and Math is the language of universe
-- ⚡ Fun fact: 
- - I can beat you in space trivia, harry potter trivia and air-hockey.
- - My humor is grade A, top notch, premium quality horses#it  
+PS: I can beat you in space trivia, harry potter trivia and air-hockey.
+  
