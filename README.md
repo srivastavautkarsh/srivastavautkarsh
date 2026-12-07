@@ -1,4 +1,4 @@
-## Hi there 👋 My name is Utkarsh. This is a newer profile from my alternate profile: https://github.com/utkarshsrivastava
+##  👋 . This is a newer profile.  Alternate profile: https://github.com/utkarshsrivastava
 
 
 **srivastavautkarsh/srivastavautkarsh** 
