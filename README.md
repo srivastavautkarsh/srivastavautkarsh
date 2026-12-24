@@ -1,9 +1,8 @@
 ##  Older profile: https://github.com/utkarshsrivastava
-
-
-**srivastavautkarsh/srivastavautkarsh** 
-
-- 🔭 Open to new roles that align with my skillset , expertise and passion. Also working on own startup on the side along with MBA.
+- 🔭 Like Designing, GenAI and Philosophy
+- Working on establishing my own startup on the side along with an MBA.
+- https://huggingface.co/srivastavautkarsh
+- 
 - Alternate profile: https://github.com/utkarshsrivastava
 
 PS: Enjoy air-hockey, science and harry potter trivia.
