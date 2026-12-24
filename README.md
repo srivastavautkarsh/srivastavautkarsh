@@ -1,16 +1,10 @@
-##  👋 . This is a newer profile.  Alternate profile: https://github.com/utkarshsrivastava
+##  Older profile: https://github.com/utkarshsrivastava
 
 
 **srivastavautkarsh/srivastavautkarsh** 
 
-- 🔭 I’m currently working on a startup but I am open to new roles that align with my skillset , expertise and passion
-- 📫 How to reach me   
-
-  Personally: Don't.
-  
-  Professionally: about.me/srivastavautkarsh
+- 🔭 Open to new roles that align with my skillset , expertise and passion. Also working on own startup on the side along with MBA.
 - Alternate profile: https://github.com/utkarshsrivastava
-- Leetcode : https://leetcode.com/u/srivastavautkarsh_/
 
-PS: I can beat you in space trivia, harry potter trivia and air-hockey.
+PS: Enjoy air-hockey, science and harry potter trivia.
   
